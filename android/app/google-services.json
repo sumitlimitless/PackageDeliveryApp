@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "915233531274",
+    "firebase_url": "https://greetp-35e8e-default-rtdb.firebaseio.com",
+    "project_id": "greetp-35e8e",
+    "storage_bucket": "greetp-35e8e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915233531274:android:9e143f5cb8f4968b0c1473",
+        "android_client_info": {
+          "package_name": "com.example.greetp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgLh2k79VLtyuLYyAE4jrOM9qHJ2YR4_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915233531274:android:4bb8213eedf8669b0c1473",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgLh2k79VLtyuLYyAE4jrOM9qHJ2YR4_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
